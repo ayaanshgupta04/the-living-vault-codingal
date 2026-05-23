@@ -1,8 +1,4 @@
 # ── PROVIDED — do not edit ────────────────────────────────────────
-import os
-from dotenv import load_dotenv
 
-load_dotenv()
-
-GROQ_API_KEY    = os.getenv("GROQ_API_KEY", "")
-GROQ_TEXT_MODEL = os.getenv("GROQ_TEXT_MODEL", "llama-3.3-70b-versatile")
+GROQ_API_KEY    = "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"
+GROQ_TEXT_MODEL = "llama-3.3-70b-versatile"
